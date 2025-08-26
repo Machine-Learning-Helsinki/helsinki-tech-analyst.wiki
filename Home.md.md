@@ -9,7 +9,7 @@ The goal of this project is to build a full stack AI application that ingests an
 ---
 ## Document Pages
 
-* ** [[1. Data Pipeline]]** : Document for data ingestion, filtering and storage process
+ ** [[1. Data Pipeline]]** : Document for data ingestion, filtering and storage process
 
 * ** [[2. Ml Logic]]** : Explains the core AI components, including embedding generation and the RAG system.
 
