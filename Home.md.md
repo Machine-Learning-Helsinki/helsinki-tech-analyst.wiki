@@ -11,11 +11,11 @@ The goal of this project is to build a full stack AI application that ingests an
 
 * [[1. Data Pipeline]] : Document for data ingestion, filtering and storage process
 
-* ** [[2. Ml Logic]]** : Explains the core AI components, including embedding generation and the RAG system.
+* [[2. Ml Logic]] : Explains the core AI components, including embedding generation and the RAG system.
 
-* ** [[3. API Backend]]** : Details on FastAPI server, its endpoints and how it connects services.
+* [[3. API Backend]] : Details on FastAPI server, its endpoints and how it connects services.
 
-* ** [[4. Frontend]]** : Information on the user-facing web application .
+* [[4. Frontend]] : Information on the user-facing web application .
 
 
 ![Full stack process model](https://github.com/user-attachments/assets/3da361f2-5fdc-4adf-9ed1-cd7d1ed48e71)
