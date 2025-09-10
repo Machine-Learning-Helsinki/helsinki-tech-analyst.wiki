@@ -1,4 +1,4 @@
-# Welcome to the AI news Analyst project wiki !
+# Welcome to the AI news Analyst project **Ask Salmiakki** wiki !
 
 This wiki contains the technical documentation for our project. It details the architecture, components and setup for each part of the system.
 
